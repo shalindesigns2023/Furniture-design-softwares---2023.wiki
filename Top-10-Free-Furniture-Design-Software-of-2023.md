@@ -22,7 +22,7 @@ Walk through your models in 3D to get a better feel for the space
 
 **Get Inspired Now: [10 Easy Ways To Speed Up Your 3D Furniture Design Process](https://shalindesigns.com/blog/speed-up-your-3d-furniture-design-process/)**
 
-**2. Foyr Neo: **
+**2. Foyr Neo:**
 
 Foyr Neo is a cloud-based interior design software that allows you to create 2D and 3D floor plans, render your designs in high-quality 4K, and even create a virtual reality (VR) experience for your clients. It has a wide range of features, including a library of 3D models, materials, and textures. You can also import your own models and textures. Foyr Neo is a great option for both beginners and experienced designers.
 
