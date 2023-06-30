@@ -6,7 +6,7 @@ The [top 10 free furniture design software of 2023](https://shalindesigns.com/bl
 
 ****Let's explore these software options and embark on an exciting journey of furniture design without any financial constraints.****
 
-*1. Sweet Home 3D: *
+**1. Sweet Home 3D: **
 
 Sweet Home 3D is a free and open-source 3D home design software that can be used for furniture design. It has a simple interface that makes it easy to create 2D and 3D models of furniture. Sweet Home 3D is a great option for beginners and experienced designers who want a free and open-source 3D home design software.
 
@@ -22,7 +22,7 @@ Walk through your models in 3D to get a better feel for the space
 
 **Get Inspired Now: [10 Easy Ways To Speed Up Your 3D Furniture Design Process](https://shalindesigns.com/blog/speed-up-your-3d-furniture-design-process/)**
 
-**## 2. Foyr Neo: **
+**2. Foyr Neo: **
 
 Foyr Neo is a cloud-based interior design software that allows you to create 2D and 3D floor plans, render your designs in high-quality 4K, and even create a virtual reality (VR) experience for your clients. It has a wide range of features, including a library of 3D models, materials, and textures. You can also import your own models and textures. Foyr Neo is a great option for both beginners and experienced designers.
 
@@ -35,7 +35,7 @@ Render your plans in high-quality 4K
 Create a virtual reality (VR) experience for your clients
 Share your plans with others
 
-**## 3. SolidWorks : **
+**3. SolidWorks : **
 
 SolidWorks is a leading CAD software that empowers furniture designers with its precision, innovation, ease of use, and reliability. With a wide range of modeling tools, realistic visualisations, and collaboration features, SolidWorks enables designers to create intricate and detailed 3D furniture models. Its emphasis on engineering and manufacturability ensures durability and functionality. Compatible with Windows, SolidWorks is a trusted choice for professionals in the industry, providing a user-friendly interface and robust technical support. If you're looking for a powerful tool to bring your furniture design ideas to life, SolidWorks is the go-to software.
 
@@ -53,7 +53,7 @@ Engineering and manufacturability: SolidWorks emphasizes engineering and manufac
 
 **Unlock the Secrets: [7 Ways to Find Furniture Modelling Services for Your Project](https://shalindesigns.com/blog/furniture-modelling-services-for-your-project/)**
 
-**## 4. CAD Pro: **
+**4. CAD Pro: **
 
 It has a wide range of features, including 2D sketching, 3D modeling, 3D rendering, and collaboration tools. CAD Pro is a great option for beginners and experienced designers who need free CAD software.
 
@@ -68,7 +68,7 @@ Here are some of the features of CAD Pro that can be used for furniture design:
 Integration with manufacturing processes: This can help you to ensure that your designs are compatible with the manufacturing process, and that you can get your furniture to market quickly and efficiently.
 
 
-**## 5. SketchList 3D :**
+**5. SketchList 3D :**
 
 SketchList 3D is a free [3D furniture design](https://shalindesigns.com/3d-furniture-design/) software that is easy to use. It has a drag-and-drop interface that makes it easy to create 3D models of furniture. SketchList 3D is a great option for beginners who want to create 3D models of furniture, as well as experienced designers who want a quick and easy way to create prototypes or visualize their designs.
 
@@ -84,7 +84,7 @@ Integrated optimization tools: This can help you to improve the efficiency and s
 
 **Start Exploring: [Best Office Furniture Design Ideas & Trends](https://shalindesigns.com/blog/office-furniture-design-ideas-trends/)**
 
-**## 6. PRO100: **
+**6. PRO100: **
 
 PRO100 is a powerful furniture design software that enhances the design process with advanced visualization capabilities. Create detailed 3D models, customize materials, and achieve stunning visualizations. Streamline project management and collaborate efficiently with PRO100.
 
@@ -98,7 +98,7 @@ Project management: This system helps you to track your projects and collaborate
 
 Collaboration: This allows you to share your designs with other designers and get feedback. You can export your designs to a variety of formats, and you can also use PRO100's built-in chat and file sharing tools.
 
-**## 7. SmartDraw Cabinet Designer: **
+**7. SmartDraw Cabinet Designer: **
 
 SmartDraw Cabinet Designer is a user-friendly software that simplifies cabinet design. With an intuitive interface and extensive library, create professional cabinet layouts with ease. Generate precise measurements and collaborate seamlessly. Simplify your cabinet design process with SmartDraw Cabinet Designer.
 
@@ -114,7 +114,7 @@ Precise measurements: This feature generates precise measurements for your cabin
 
 Read Related: [Best Furniture Cabinet Hardware Ideas](https://shalindesigns.com/blog/furniture-cabinet-hardware-ideas/)
 
-**## 8. Master Design ART-SHOP X-Lite**
+**8. Master Design ART-SHOP X-Lite**
 
 Master Design ART-SHOP X-Lite is a powerful 3D design software that is easy to use. It has an intuitive interface and a wide range of features, including 2D sketching, 3D modeling, and 3D rendering. ART-SHOP X-Lite is a great option for beginners and experienced designers who want a free 2D and 3D furniture design software.
 
@@ -134,7 +134,7 @@ Lighting: Allows you to create realistic lighting effects in your furniture desi
 
 Export: ART-SHOP X-Lite allows you to export your furniture designs in a variety of formats, including OBJ, STL, and FBX.
 
-**## 9. Google SketchUp**
+**9. Google SketchUp**
 
 is a free, [3D modeling](https://shalindesigns.com/blog/tips-for-3d-modeling-in-furniture-design/) software that is popular with beginners and professionals alike. It has a simple interface that makes it easy to create 3D models of objects, including furniture, buildings, and landscapes. SketchUp is also a great option for those who want to create 3D models for use in gaming, animation, and other applications.
 
@@ -148,7 +148,7 @@ Vast library of pre-built models: Users can use it to create their own 3D models
 
 Realistic visualisations: Allows users to create realistic visualisations of their 3D models. These visualisations can be used to showcase designs, or they can be used to create marketing materials.
 
-**## 10. Blender**
+**10. Blender**
 
 While Blender is primarily known for its powerful 3D animation capabilities, it can also be used for furniture design. It provides an extensive set of modeling tools, including sculpting, texturing, and rendering. Blender's community is active and supportive, offering tutorials and resources for beginners.
 
