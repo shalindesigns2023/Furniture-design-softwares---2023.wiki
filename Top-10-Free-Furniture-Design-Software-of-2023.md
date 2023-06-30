@@ -18,7 +18,7 @@ Add furniture, appliances, and other objects to your models
 Customize the appearance of your models with different materials, textures, and colours
 Walk through your models in 3D to get a better feel for the space
 
-![Furniture Design Software ](https://prnt.sc/8K3NYr6T-yep)
+![Furniture Design Software - Shalin Designs](https://ibb.co/NLqZVfW)
 
 **Get Inspired Now: [10 Easy Ways To Speed Up Your 3D Furniture Design Process](https://shalindesigns.com/blog/speed-up-your-3d-furniture-design-process/)**
 
