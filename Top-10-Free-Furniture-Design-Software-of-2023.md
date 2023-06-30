@@ -6,7 +6,7 @@ The [top 10 free furniture design software of 2023](https://shalindesigns.com/bl
 
 ****Let's explore these software options and embark on an exciting journey of furniture design without any financial constraints.****
 
-**1. Sweet Home 3D: **
+**1. Sweet Home 3D:**
 
 Sweet Home 3D is a free and open-source 3D home design software that can be used for furniture design. It has a simple interface that makes it easy to create 2D and 3D models of furniture. Sweet Home 3D is a great option for beginners and experienced designers who want a free and open-source 3D home design software.
 
